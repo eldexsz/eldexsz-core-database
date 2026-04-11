@@ -1,4 +1,15 @@
 {
-  "tokens": [
-    "7815358758:AAGkEGQVfS4ylkwSiZpWFE3VUIM_qDJCjEI"]
+  "status": true,
+  "data": {
+    "mod_status": "Premium Active",
+    "key_code": "29180a59-2918-2d39-cefe-cefe2d390a59",
+    "game": "mobile-legends-external",
+    "devices": "1/1",
+    "status": "active",
+    "registrator": "SNITHRXERC MLBB",
+    "expired": "12-04-2026 23:59:59",
+    "last_login_at": "04-04-2026 14:05:59",
+    "created_at": "31-03-2026 15:23:09",
+    "server_sig": "a8879de3"
+  }
 }
